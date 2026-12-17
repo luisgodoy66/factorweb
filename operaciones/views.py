@@ -37,7 +37,7 @@ from bases.views import SinPrivilegios
 
 from datetime import date, timedelta, datetime
 from decimal import Decimal
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 
 FACTURAS_PURAS = 'F'
 FACTURAS_CON_ACCESORIOS = 'A'
